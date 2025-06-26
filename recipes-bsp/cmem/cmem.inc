@@ -9,7 +9,7 @@ SRCREV = "4f970f053b42e8d2a6f1a8cd4b14786196468fd3"
 
 PV = "4.16.00.00+git${SRCPV}"
 
-SRC_URI = "git://git.ti.com/ipc/ludev.git;protocol=git;branch=${BRANCH}"
+SRC_URI = "https://git.ti.com/git/ipc/ludev.git;protocol=git;branch=${BRANCH}"
 
 S = "${WORKDIR}/git"
 COMPATIBLE_HOST ?= "null"
